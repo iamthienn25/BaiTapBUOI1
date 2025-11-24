@@ -1,0 +1,7 @@
+C:\Users\Administrator\source\repos\Lab01\Lab02\obj\Debug\Lab02.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\Lab01\Lab02\obj\Debug\Lab02.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Lab01\Lab02\bin\Debug\Lab02.exe.config
+C:\Users\Administrator\source\repos\Lab01\Lab02\bin\Debug\Lab02.exe
+C:\Users\Administrator\source\repos\Lab01\Lab02\bin\Debug\Lab02.pdb
+C:\Users\Administrator\source\repos\Lab01\Lab02\obj\Debug\Lab02.exe
+C:\Users\Administrator\source\repos\Lab01\Lab02\obj\Debug\Lab02.pdb
